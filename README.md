@@ -2,7 +2,7 @@
 
 AI engineer based in Dublin. I orchestrate AI agents (Claude Code and Codex) to develop, review and test code in parallel, and keep ownership of the technical decisions and quality assurance. I have a BSc in Computer and Systems Sciences from Stockholm University (2026), and I'm studying game development at Forsbergs Skola (2025–2027), working on gameplay programming and tools in Unreal Engine 5.
 
-**Looking for:** a junior or graduate role in AI engineering, software development, test automation or game development, in Dublin (on-site or hybrid) or remote.
+**Looking for:** a role in AI engineering, software development, test automation or game development, in Dublin (on-site or hybrid) or remote.
 
 #### What I'm building
 
